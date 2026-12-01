@@ -1,0 +1,84 @@
+/**
+ * Theme Name: Anon Child
+ * Description: This is a child theme of Anon
+ * Author: ZooTemplate
+ * Author URI: http://zootemplate.com
+ * Template: anon2x
+ * Version: 1.7.6
+ */
+
+/*
+body {
+    overflow-x: hidden;
+}
+#page{
+	overflow:hidden;
+}
+.page-content{
+	position:relative;
+}
+*/
+
+
+
+.wrap-toggle-products-layout {
+    display: none !important;
+}
+
+.wpcf7-form .wpcf7-response-output.wpcf7-validation-errors {
+    color: #000;
+    background-color: #C4D689;
+    border: 0;
+    padding: 10px;
+}
+.wpcf7-form .wpcf7-response-output.wpcf7-mail-sent-ok {
+    color: #4F8A10;
+    background-color: #C4D689;
+    border: 0;
+    padding: 10px;
+}
+div.wpcf7-mail-sent-ok:before,div.wpcf7-validation-errors:before {
+    font: 26px/30px dashicons;
+    margin-right: 16px;
+    vertical-align: middle;
+}
+div.wpcf7-mail-sent-ok:before {
+    content: "\f147";
+}
+div.wpcf7-validation-errors:before {
+    content: "\f158";
+}
+.heading-guarantee-safe-checkout-logo {
+	display:none;
+	padding:0;
+}
+#ship-to-different-address{
+	display:none;
+}
+.woocommerce-shipping-calculator {
+    display:none;
+}
+.woocommerce form .form-row input.input-text, .woocommerce form .form-row textarea {
+    background-color: #fff;
+}
+.menu-item {
+    width: auto;
+}
+.woocommerce form .form-row .optional {
+    visibility: hidden;
+}
+.woocommerce .shop_table.woocommerce-checkout-review-order-table table th, .woocommerce .shop_table.woocommerce-checkout-review-order-table table td {
+    background: #C4D689;
+}
+@media screen and (max-width: 992px){
+.woocommerce li.product .btn-quick-view {
+    display: none !important;
+}}
+
+.cleverwa-toggle {bottom:110px !important;}
+.cleverwa-container .cleverwa-box { bottom: 12em;}
+
+.cafe-site-menu.horizontal .menu-item>ul {
+    background: #DBC0C0 !important;
+}
+
